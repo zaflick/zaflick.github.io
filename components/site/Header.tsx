@@ -66,7 +66,7 @@ export default function Header() {
         </button>
         <a className="bar-logo" href={links.home} aria-label="Zaflick home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset("/assets/zaflick-wordmark.png")} alt="Zaflick" width={520} height={108} />
+          <img src={asset("/assets/zaflick-wordmark.webp")} alt="Zaflick" width={520} height={108} />
         </a>
         <div className="bar-right">
           <nav className="bar-quick" aria-label="Quick links">

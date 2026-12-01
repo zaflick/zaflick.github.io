@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { preload } from "react-dom";
 import { asset } from "@/lib/site";
 import { noMotion3D } from "@/components/three/gl-check";
 
@@ -14,6 +15,10 @@ import { noMotion3D } from "@/components/three/gl-check";
 export default function HeroFabric() {
   const wrap = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
+
+  // The still is the page's largest paint: start it from <head>, one size per screen.
+  preload(asset("/assets/img/story-hero-lg.webp"), { as: "image", type: "image/webp", fetchPriority: "high", media: "(min-width: 900px)" });
+  preload(asset("/assets/img/story-hero-m.webp"), { as: "image", type: "image/webp", fetchPriority: "high", media: "(max-width: 899px)" });
 
   useEffect(() => {
     const box = wrap.current;
@@ -104,7 +109,7 @@ export default function HeroFabric() {
         <source media="(min-width: 900px)" srcSet={asset("/assets/img/story-hero-lg.webp")} type="image/webp" />
         <source srcSet={asset("/assets/img/story-hero-m.webp")} type="image/webp" />
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={asset("/assets/img/story-hero.jpg")} alt="" fetchPriority="high" decoding="async" />
+        <img src={asset("/assets/img/story-hero.jpg")} alt="" fetchPriority="high" />
       </picture>
       <canvas ref={canvas} />
       <div className="home-fabric-scrim" />

@@ -38,7 +38,7 @@ export default function Footer() {
       <div className="foot-top">
         <div className="foot-brand">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset("/assets/zaflick-wordmark.png")} alt="Zaflick" width={520} height={108} />
+          <img src={asset("/assets/zaflick-wordmark.webp")} alt="Zaflick" width={520} height={108} />
           <p className="mono">{BRAND.tagline}</p>
           {/* Contact on every page (playbook 4.5). WhatsApp appears once the number is set. */}
           <ul className="foot-contact">
