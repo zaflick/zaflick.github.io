@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/313rh68xpuq0s.css","style"]
+:HC["/",""]
+:HL["/fonts/archivo-zf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/rethink-zf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/assets/zaflick-wordmark.webp","image"]
+:HL["/assets/img/p-active-tshirt-front.webp","image",{"imageSrcSet":"/assets/img/p-active-tshirt-front-800.webp 800w, /assets/img/p-active-tshirt-front.webp 1000w","imageSizes":"(max-width: 900px) 100vw, 50vw","fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"product","t":"d","k":"active-tshirt","s":["about","blog","cast-your-crew","circle","contact","faq","founding-testers","her","him","in","looks","plans","privacy","size-guide"]},"h":65600,"c":"$Q2"}]]
+0:{"b":"XH4xX-r677iGKkVGsQ5BD","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

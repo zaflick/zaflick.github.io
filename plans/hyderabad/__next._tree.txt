@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/313rh68xpuq0s.css","style"]
+:HC["/",""]
+:HL["/fonts/archivo-zf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/rethink-zf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/assets/zaflick-wordmark.webp","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"city","t":"d","k":"hyderabad","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"plans","h":131136,"c":"$Q2"}]]
+0:{"b":"XH4xX-r677iGKkVGsQ5BD","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
