@@ -2,10 +2,9 @@
 
 import { useMember } from "@/lib/member";
 import { links } from "@/lib/site";
-import { Todo } from "@/components/site/bits";
 import ShareButton from "@/components/site/ShareButton";
 
-/** Section 5: the referral, called "Bring a friend". No ₹ amounts until the founders confirm them. */
+/** Section 5: the referral, called "Bring a friend". ₹250 gift card in every order: Rahul OK'd it, Ayushi chose the wording (18 Dec 2026). */
 export default function BringFriend() {
   const member = useMember();
   return (
@@ -25,9 +24,7 @@ export default function BringFriend() {
             </a>
           )}
         </div>
-        <Todo>
-          The ₹250 wallet credit for both friends, and the ₹250 gift card in the box to give a friend, go here once the founders confirm them.
-        </Todo>
+        <p className="home-sub">When the first drop opens, every order comes with a ₹250 gift card in the box, to give to a friend.</p>
       </div>
     </section>
   );

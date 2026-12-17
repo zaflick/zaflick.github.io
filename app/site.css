@@ -1112,6 +1112,10 @@
   padding-top: 16px;
   border-top: 1px solid var(--line);
 }
+.founder-bio .text-link {
+  display: inline-block;
+  margin-top: 10px;
+}
 .founder-name {
   margin-bottom: 8px;
   font-size: 21px;

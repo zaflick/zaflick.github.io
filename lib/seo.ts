@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BRAND, IS_LIVE, SITE_URL, SOCIAL, EMAIL } from "./site";
+import { BRAND, IS_LIVE, SITE_URL, SOCIAL, EMAIL, PHONE } from "./site";
 import { FOUNDERS } from "./content/founders";
 
 type MetaInput = {
@@ -54,7 +54,7 @@ export const orgSchema = () => ({
     { "@type": "City", name: "Bengaluru" },
   ],
   sameAs: SOCIAL.map((s) => s.url),
-  contactPoint: [{ "@type": "ContactPoint", contactType: "customer support", email: EMAIL.admin, areaServed: "IN", availableLanguage: ["en"] }],
+  contactPoint: [{ "@type": "ContactPoint", contactType: "customer support", telephone: PHONE.tel, email: EMAIL.admin, areaServed: "IN", availableLanguage: ["en"] }],
 });
 
 /** One Person per founder, for the About page. No `image`: who is in which photo isn't confirmed. */
@@ -69,6 +69,7 @@ export const founderSchema = () =>
     worksFor: { "@type": "Organization", "@id": `${SITE_URL}/#org`, name: BRAND.name },
     knowsAbout: f.knowsAbout,
     ...(f.alumniOf ? { alumniOf: { "@type": "CollegeOrUniversity", name: f.alumniOf } } : {}),
+    ...(f.linkedin ? { sameAs: [f.linkedin] } : {}),
   }));
 
 export const websiteSchema = () => ({

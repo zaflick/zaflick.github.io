@@ -106,7 +106,7 @@ const BANK: Group[] = [
       {
         id: "share",
         q: "Can I bring a friend into the Circle?",
-        a: "Yes. Once you join, you get a Bring a friend button with your own link. Anyone who joins through it is in the Circle the same way you were. Good times are better with company.",
+        a: "Yes. Once you join, you get a Bring a friend button with your own link. Anyone who joins through it is in the Circle the same way you were. And when the first drop opens, every order comes with a ₹250 gift card in the box, to give to a friend.",
       },
       {
         id: "updates",
@@ -258,7 +258,7 @@ const BANK: Group[] = [
       {
         id: "contact",
         q: "How do I reach you?",
-        a: "Message @houseofzaflick on Instagram, or use the contact page. Questions about your data go to admin@zaflick.com.",
+        a: "Call or WhatsApp us on +91 73829 95200, message @houseofzaflick on Instagram, or use the contact page. Questions about your data go to admin@zaflick.com.",
       },
       {
         id: "partners",

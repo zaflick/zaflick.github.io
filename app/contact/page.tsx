@@ -1,5 +1,5 @@
 import { pageMeta } from "@/lib/seo";
-import { EMAIL, links, WHATSAPP } from "@/lib/site";
+import { EMAIL, links, PHONE, WHATSAPP } from "@/lib/site";
 import { Crumbs, PageHead } from "@/components/site/bits";
 import LeadForm from "@/components/site/LeadForm";
 
@@ -7,7 +7,7 @@ import LeadForm from "@/components/site/LeadForm";
 export const metadata = pageMeta({
   title: "Contact Zaflick: questions, collabs, partners and press",
   description:
-    "How to reach Zaflick: message @houseofzaflick on Instagram, or email us about collaborations, partnerships, press or your data.",
+    "How to reach Zaflick: call or WhatsApp +91 73829 95200, message @houseofzaflick on Instagram, or email us about collabs, partners, press or your data.",
   path: "/contact",
 });
 
@@ -33,6 +33,9 @@ export default function Page() {
               WhatsApp <span aria-hidden="true">↗</span>
             </a>
           ) : null}
+          <a className="btn btn-ghost" href={`tel:${PHONE.tel}`} data-track="call_click">
+            Call {PHONE.display}
+          </a>
         </div>
       </PageHead>
 

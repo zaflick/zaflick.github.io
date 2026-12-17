@@ -1,4 +1,4 @@
-import { asset, links, BRAND, EMAIL, LEGAL_NOTE, SOCIAL, WHATSAPP, WHATSAPP_TEXT } from "@/lib/site";
+import { asset, links, BRAND, EMAIL, LEGAL_NOTE, PHONE, SOCIAL, WHATSAPP, WHATSAPP_TEXT } from "@/lib/site";
 
 const COLS = [
   {
@@ -44,6 +44,9 @@ export default function Footer() {
           <ul className="foot-contact">
             <li>
               <a href={`mailto:${EMAIL.marketing}`}>{EMAIL.marketing}</a>
+            </li>
+            <li>
+              <a href={`tel:${PHONE.tel}`} data-track="call_click">Call {PHONE.display}</a>
             </li>
             <li>
               <a href={links.instagram} rel="noopener" target="_blank">DM @houseofzaflick</a>

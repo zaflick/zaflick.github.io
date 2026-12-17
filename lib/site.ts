@@ -26,6 +26,8 @@ export const FORMS_ENDPOINT = process.env.NEXT_PUBLIC_FORMS_ENDPOINT || "";
 /** Digits only, e.g. 919876543210. Empty = WhatsApp buttons hidden (same rule as the live site). */
 export const WHATSAPP = process.env.NEXT_PUBLIC_WHATSAPP || "";
 export const WHATSAPP_TEXT = "Hi Zaflick, please add me to the Circle.";
+/** Calls and WhatsApp share one number (Ayushi, 18 Dec 2026). WhatsApp itself is set in package.json build:live. */
+export const PHONE = { display: "+91 73829 95200", tel: "+917382995200" };
 
 export const BRAND = {
   name: "Zaflick",

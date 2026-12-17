@@ -25,6 +25,8 @@ export type Founder = {
   summary: string;
   knowsAbout: string[];
   alumniOf?: string;
+  /** Public LinkedIn profile, from Rahul's email of Dec 2026. */
+  linkedin?: string;
 };
 
 export const FOUNDERS: Founder[] = [
@@ -43,6 +45,7 @@ export const FOUNDERS: Founder[] = [
       "Founder of Zaflick, from Visakhapatnam, and the first person in his family to go into business. Studied computer science and did an MBA at IIM Amritsar; background in data science, with work in sales, political strategy and product development.",
     knowsAbout: ["Data science", "Marketing", "Sales", "Product development"],
     alumniOf: "Indian Institute of Management Amritsar",
+    linkedin: "https://www.linkedin.com/in/drahulraja531/",
   },
   {
     id: "hemanth-kumar-jami",
@@ -59,6 +62,7 @@ export const FOUNDERS: Founder[] = [
     summary:
       "Founder of Zaflick, from Visakhapatnam. Graduated in computer science engineering; a traveller and creative professional with a background in photography, capturing weddings and wildlife.",
     knowsAbout: ["Photography", "Travel"],
+    linkedin: "https://www.linkedin.com/in/j-hemanth-kumar-85702747/",
   },
 ];
 

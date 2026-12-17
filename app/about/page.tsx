@@ -82,6 +82,11 @@ export default function Page() {
               <div key={f.id} id={f.id} className="founder-bio">
                 <h3 className="founder-name">{f.name}</h3>
                 <StoryText lines={f.bio} className="soft" />
+                {f.linkedin ? (
+                  <a className="text-link" href={f.linkedin} rel="noopener" target="_blank" data-track="founder_linkedin">
+                    {f.first} on LinkedIn <span aria-hidden="true">↗</span>
+                  </a>
+                ) : null}
               </div>
             ))}
           </div>
