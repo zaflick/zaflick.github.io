@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/3r9d_ng2ebpnj.css","style"]
+:HC["/",""]
+:HL["/fonts/archivo-zf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/rethink-zf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/assets/zaflick-wordmark.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"size-guide","h":64,"c":"$Q2"}]]
+0:{"b":"LaFm58Wp-WWdkTe0eD2rx","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/3r9d_ng2ebpnj.css","style"]
+:HC["/",""]
+:HL["/fonts/archivo-zf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/rethink-zf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/assets/zaflick-wordmark.webp","image"]
+:HL["/assets/img/friends.webp","image",{"imageSrcSet":"/assets/img/friends-800.webp 800w, /assets/img/friends-1200.webp 1200w, /assets/img/friends.webp 1800w","imageSizes":"(max-width: 900px) 100vw, 50vw","fetchPriority":"high"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"cast-your-crew","h":64,"c":"$Q2"}]]
+0:{"b":"LaFm58Wp-WWdkTe0eD2rx","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
