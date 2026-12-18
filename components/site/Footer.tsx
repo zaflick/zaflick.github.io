@@ -4,6 +4,7 @@ const COLS = [
   {
     h: "Shop the drop",
     items: [
+      ...(links.shop ? [{ label: "Shop", href: links.shop }] : []),
       { label: "Her", href: links.her },
       { label: "Him", href: links.him },
       { label: "Looks", href: links.looks },

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PRODUCTS, bySlug, COLLECTIONS } from "@/lib/content/products";
 import { pageMeta } from "@/lib/seo";
-import { SITE_URL, links } from "@/lib/site";
+import { SITE_URL, SHOP_URL, links, shopProductUrl } from "@/lib/site";
 import { Crumbs, Img, ConceptNote, JsonLd, ProductCard, JoinBand } from "@/components/site/bits";
 
 export const dynamicParams = false;
@@ -82,9 +82,20 @@ export default async function Page({ params }: Props) {
               <dd>Shared with the Circle first</dd>
             </div>
           </dl>
-          <a className="btn btn-accent btn-lg pdp-cta" href={links.circle} data-join={p.name.toLowerCase()}>
-            {p.nextDrop ? "Hear when it drops" : "Join the Circle"}
-          </a>
+          {SHOP_URL && !p.nextDrop ? (
+            <div className="pdp-buy">
+              <a className="btn btn-accent btn-lg pdp-cta" href={shopProductUrl(p.slug)} data-track="shop_click">
+                Buy now <span aria-hidden="true">↗</span>
+              </a>
+              <a className="btn btn-ghost btn-lg pdp-cta" href={links.circle} data-join={p.name.toLowerCase()}>
+                Join the Circle
+              </a>
+            </div>
+          ) : (
+            <a className="btn btn-accent btn-lg pdp-cta" href={links.circle} data-join={p.name.toLowerCase()}>
+              {p.nextDrop ? "Hear when it drops" : "Join the Circle"}
+            </a>
+          )}
           <ul className="ticks pdp-features">
             {p.features.map((f) => (
               <li key={f}>{f}</li>

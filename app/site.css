@@ -480,6 +480,10 @@
   width: 100%;
   justify-content: center;
 }
+.pdp-buy {
+  display: grid;
+  gap: 10px;
+}
 .pdp-help {
   margin-top: 22px;
   font-size: 14px;

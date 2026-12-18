@@ -29,6 +29,15 @@ export const WHATSAPP_TEXT = "Hi Zaflick, please add me to the Circle.";
 /** Calls and WhatsApp share one number (Ayushi, 18 Dec 2026). WhatsApp itself is set in package.json build:live. */
 export const PHONE = { display: "+91 73829 95200", tel: "+917382995200" };
 
+/**
+ * The Shopify store (shop.zaflick.com at launch). Empty = every shop button stays hidden, the same
+ * rule as WHATSAPP, so nobody lands on the store's password page before it opens.
+ */
+export const SHOP_URL = (process.env.NEXT_PUBLIC_SHOP_URL || "").replace(/\/$/, "");
+const shopUtm = (campaign: string) => `utm_source=zaflick.com&utm_medium=site&utm_campaign=${campaign}`;
+/** A piece's page in the shop. Shopify handles match the site's slugs (checked 18 Dec 2026). */
+export const shopProductUrl = (slug: string) => (SHOP_URL ? `${SHOP_URL}/products/${slug}?${shopUtm("product_page")}` : "");
+
 export const BRAND = {
   name: "Zaflick",
   legal: "Zaflick Lifestyle Pvt. Ltd.",
@@ -72,6 +81,8 @@ export const links = {
   plans: href("/plans"),
   invite: href("/in"),
   instagram: "https://www.instagram.com/houseofzaflick/",
+  /** Empty until the shop opens (see SHOP_URL). */
+  shop: SHOP_URL ? `${SHOP_URL}/?${shopUtm("nav")}` : "",
 };
 
 export const CONCEPT_NOTE =

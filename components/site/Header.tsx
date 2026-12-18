@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { asset, links, BASE } from "@/lib/site";
 
 const MAIN = [
+  ...(links.shop ? [{ label: "Shop", href: links.shop }] : []),
   { label: "Her", href: links.her },
   { label: "Him", href: links.him },
   { label: "Looks", href: links.looks },
@@ -70,6 +71,7 @@ export default function Header() {
         </a>
         <div className="bar-right">
           <nav className="bar-quick" aria-label="Quick links">
+            {links.shop ? <a href={links.shop} data-track="shop_click">Shop</a> : null}
             <a href={links.her} aria-current={here(links.her)}>Her</a>
             <a href={links.him} aria-current={here(links.him)}>Him</a>
             <a href={links.blog} aria-current={here(links.blog)}>Blog</a>
